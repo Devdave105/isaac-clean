@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KI| Professional Home & Office Cleaning</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        /* Define Inter font and set base styles */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Very light background for a clean feel */
+            color: #1f2937; /* Dark text */
+        }
+        /* Custom Tailwind Configuration (using cyan for the main accent) */
+        .primary-accent {
+            background-color: #06b6d4; /* Tailwind Cyan-500 */
+        }
+        .text-primary-accent {
+            color: #06b6d4;
+        }
+        .hover\:bg-primary-accent-dark:hover {
+            background-color: #0891b2; /* Tailwind Cyan-600 */
+        }
+        /* Smooth scrolling for navigation links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Responsive Navbar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md border-b border-gray-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#home" class="text-2xl font-bold flex items-center">
+                <i data-lucide="sparkles" class="w-6 h-6 mr-2 text-[#06b6d4]"></i>
+                <span class="text-gray-800">K.I</span><span class="text-[#06b6d4]">Clean</span>
+            </a>
+            
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex space-x-6 lg:space-x-10 items-center">
+                <a href="#services" class="text-gray-600 hover:text-[#06b6d4] transition duration-300 font-medium">Services</a>
+                <a href="#why-us" class="text-gray-600 hover:text-[#06b6d4] transition duration-300 font-medium">Why Us</a>
+                <a href="#quote" class="text-gray-600 hover:text-[#06b6d4] transition duration-300 font-medium">Get Quote</a>
+                <a href="tel:2347024567" class="px-5 py-2 primary-accent text-white rounded-full hover:bg-primary-accent-dark transition duration-300 font-semibold shadow-lg">
+                    (234) 702-576-6125
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100 focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Navigation Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-3 space-y-2 border-t border-gray-200 bg-white">
+            <a href="#services" class="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#06b6d4]">Services</a>
+            <a href="#why-us" class="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#06b6d4]">Why Us</a>
+            <a href="#quote" class="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#06b6d4]">Get Quote</a>
+            <a href="tel:2347025766125" class="block rounded-lg px-3 py-2 text-base font-medium text-white primary-accent text-center hover:bg-primary-accent-dark transition duration-300">Call Now (234) 702-576-6125</a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+
+        <!-- 1. Hero Section (Image Background & Strong CTA) -->
+        <section id="home" class="relative py-20 md:py-32 bg-gray-900 overflow-hidden shadow-2xl rounded-b-xl mb-16">
+            <!-- Background Image Placeholder (Replace with actual image for production) -->
+            <div class="absolute inset-0 bg-cover bg-center opacity-40" 
+                 style="background-image: url('https://placehold.co/1200x600/1e293b/06b6d4?text=Professional+Cleaning'); background-position: center top;">
+            </div>
+            
+            <div class="relative max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 text-white">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+                    <span class="text-[#06b6d4]">Your Space,</span> Sparkling Clean. Guaranteed.
+                </h1>
+                <p class="mt-4 text-lg sm:text-xl text-gray-200 max-w-3xl mx-auto">
+                    Trusted professionals providing top-tier cleaning for homes and businesses across the city.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#quote" class="px-8 py-3 primary-accent text-gray-900 rounded-lg text-xl font-semibold hover:bg-primary-accent-dark transition duration-300 shadow-xl transform hover:scale-105">
+                        Book Your First Clean
+                    </a>
+                    <a href="#services" class="px-8 py-3 border border-gray-300 text-white rounded-lg text-xl font-semibold hover:bg-gray-700 transition duration-300 transform hover:scale-105">
+                        View Services
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Services Section -->
+        <section id="services" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">
+                Our <span class="text-primary-accent">Cleaning Services</span>
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-2xl mx-auto">
+                Tailored cleaning plans to fit your schedule, space, and specific needs.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#06b6d4] hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="home" class="w-10 h-10 mb-4 text-[#06b6d4]"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Residential Deep Clean</h3>
+                    <p class="text-gray-600">Perfect for first-time clients or seasonal maintenance. We get into every corner, making your home feel brand new.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#06b6d4] hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="briefcase" class="w-10 h-10 mb-4 text-[#06b6d4]"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Commercial & Office Cleaning</h3>
+                    <p class="text-gray-600">Maintain a professional image with discreet and reliable cleaning services designed around your business hours.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-[#06b6d4] hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <i data-lucide="key" class="w-10 h-10 mb-4 text-[#06b6d4]"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Move-In/Move-Out Prep</h3>
+                    <p class="text-gray-600">Ensure a smooth transition. Our comprehensive service helps renters secure their deposits or prepares homes for sale.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#quote" class="inline-flex items-center px-8 py-3 primary-accent text-white rounded-lg text-lg font-semibold hover:bg-primary-accent-dark transition duration-300 shadow-md">
+                    Request a Custom Plan
+                </a>
+            </div>
+        </section>
+        
+        <!-- 3. Why Choose Us Section (Features) -->
+        <section id="why-us" class="py-16 md:py-24 bg-gray-100 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">
+                The Sparkle Clean <span class="text-primary-accent">Difference</span>
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-2xl mx-auto">
+                We go above and beyond to ensure your complete satisfaction every single time.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="text-center bg-white p-6 rounded-xl shadow-md">
+                    <i data-lucide="shield-check" class="w-8 h-8 mx-auto mb-3 text-primary-accent"></i>
+                    <h4 class="font-bold text-lg mb-2">Insured & Vetted</h4>
+                    <p class="text-sm text-gray-500">All our cleaners are fully background-checked, insured, and bonded.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="text-center bg-white p-6 rounded-xl shadow-md">
+                    <i data-lucide="leaf" class="w-8 h-8 mx-auto mb-3 text-primary-accent"></i>
+                    <h4 class="font-bold text-lg mb-2">Eco-Friendly</h4>
+                    <p class="text-sm text-gray-500">We use non-toxic, sustainable cleaning products that are safe for your family and pets.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="text-center bg-white p-6 rounded-xl shadow-md">
+                    <i data-lucide="calendar-check" class="w-8 h-8 mx-auto mb-3 text-primary-accent"></i>
+                    <h4 class="font-bold text-lg mb-2">Flexible Scheduling</h4>
+                    <p class="text-sm text-gray-500">Book online in minutes and easily reschedule appointments at your convenience.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="text-center bg-white p-6 rounded-xl shadow-md">
+                    <i data-lucide="star" class="w-8 h-8 mx-auto mb-3 text-primary-accent"></i>
+                    <h4 class="font-bold text-lg mb-2">100% Satisfaction</h4>
+                    <p class="text-sm text-gray-500">If you're not happy, we'll return and fix it, free of charge. That's our promise.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Testimonials (Social Proof) -->
+        <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">
+                What Our <span class="text-primary-accent">Clients Say</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex text-yellow-500 mb-3">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <blockquote class="italic text-gray-700 mb-4">
+                        "The deep clean service exceeded my expectations! The team was thorough, polite, and my apartment hasn't looked this good since I moved in."
+                    </blockquote>
+                    <p class="font-semibold text-gray-800">- Sarah K., Residential Client</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex text-yellow-500 mb-3">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star-half" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <blockquote class="italic text-gray-700 mb-4">
+                        "Reliable weekly office cleaning is hard to find, but Sparkle Clean delivers consistent, high-quality results. Highly recommend for commercial spaces."
+                    </blockquote>
+                    <p class="font-semibold text-gray-800">- David L., Office Manager</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex text-yellow-500 mb-3">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <blockquote class="italic text-gray-700 mb-4">
+                        "We used their move-out service and got our full security deposit back thanks to their meticulous work. Worth every penny!"
+                    </blockquote>
+                    <p class="font-semibold text-gray-800">- Emily F., Moving Client</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Get a Quote Section (CTA Form) -->
+        <section id="quote" class="py-16 md:py-24 bg-primary-accent/10 px-4 sm:px-6 lg:px-8 rounded-xl my-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">
+                Ready for a <span class="text-primary-accent">Free Quote?</span>
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-2xl mx-auto">
+                Tell us about your cleaning needs and we'll send you a custom, no-obligation estimate within 24 hours.
+            </p>
+            
+            <div class="max-w-xl mx-auto bg-white p-8 sm:p-10 rounded-xl shadow-2xl border border-gray-200">
+                <form action="#" method="POST" class="space-y-5">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                        <input type="text" name="name" id="name" required
+                               class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 focus:ring-[#06b6d4] focus:border-[#06b6d4] focus:outline-none transition duration-150"
+                               placeholder="Your Full Name">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                        <input type="email" name="email" id="email" required
+                               class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 focus:ring-[#06b6d4] focus:border-[#06b6d4] focus:outline-none transition duration-150"
+                               placeholder="your.email@example.com">
+                    </div>
+                    <div>
+                        <label for="service_type" class="block text-sm font-medium text-gray-700 mb-2">Type of Service</label>
+                        <select id="service_type" name="service_type" required
+                                class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 focus:ring-[#06b6d4] focus:border-[#06b6d4] focus:outline-none transition duration-150">
+                            <option value="">-- Select --</option>
+                            <option value="residential">Residential Deep Clean</option>
+                            <option value="commercial">Commercial/Office</option>
+                            <option value="move">Move-In/Move-Out</option>
+                            <option value="other">Other/Custom</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="details" class="block text-sm font-medium text-gray-700 mb-2">Details (Size, Frequency, etc.)</label>
+                        <textarea id="details" name="details" rows="3" required
+                                  class="w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 focus:ring-[#06b6d4] focus:border-[#06b6d4] focus:outline-none transition duration-150"
+                                  placeholder="E.g., 3 bed / 2 bath, bi-weekly cleaning."></textarea>
+                    </div>
+                    <button type="submit"
+                            class="w-full flex justify-center items-center px-6 py-3 border border-transparent rounded-lg shadow-md text-base font-semibold text-white primary-accent hover:bg-primary-accent-dark transition duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#06b6d4]">
+                        Get My Free Quote
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 py-10 bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <!-- Col 1: Logo & Mission -->
+            <div class="col-span-2 md:col-span-1">
+                <a href="#home" class="text-2xl font-bold flex items-center mb-3">
+                    <i data-lucide="sparkles" class="w-6 h-6 mr-2 text-[#06b6d4]"></i>
+                    <span class="text-white">K.I</span><span class="text-[#06b6d4]">Clean</span>
+                </a>
+                <p class="text-sm text-gray-400">Making your world cleaner, one sparkle at a time.</p>
+            </div>
+
+            <!-- Col 2: Quick Links -->
+            <div>
+                <h4 class="font-semibold text-gray-100 mb-3">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#services" class="text-gray-400 hover:text-[#06b6d4]">Services</a></li>
+                    <li><a href="#why-us" class="text-gray-400 hover:text-[#06b6d4]">Why Choose Us</a></li>
+                    <li><a href="#quote" class="text-gray-400 hover:text-[#06b6d4]">Book Now</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Contact Info -->
+            <div>
+                <h4 class="font-semibold text-gray-100 mb-3">Contact</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li class="flex items-center"><i data-lucide="phone" class="w-4 h-4 mr-2"></i> (234) 702-576-6125</li>
+                    <li class="flex items-center"><i data-lucide="mail" class="w-4 h-4 mr-2"></i> info@K.Iclean.com</li>
+                    <li class="flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2"></i> 123 KOFO ABAYOMI ,Lagos State</li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Social Media -->
+            <div class="col-span-2 md:col-span-1">
+                <h4 class="font-semibold text-gray-100 mb-3">Connect</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-[#06b6d4] transition duration-300"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[#06b6d4] transition duration-300"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[#06b6d4] transition duration-300"><i data-lucide="twitter" class="w-6 h-6"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center text-gray-500 text-xs mt-10 border-t border-gray-700 pt-6">
+            &copy; 2025 K.I Clean. All rights reserved. | Site by David Akpan.
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // JavaScript for Mobile Menu Toggling
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            // Toggle the 'hidden' class on the mobile menu
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close the mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
